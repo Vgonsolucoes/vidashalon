@@ -12,3 +12,5 @@ next-env.d.ts
 mobile/.env
 mobile/dist-check/
 mobile/dist-ios-check/
+mobile/android/
+mobile/ios/
