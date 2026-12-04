@@ -21,8 +21,8 @@ export function Brand({ mobile = false }: { mobile?: boolean }) {
   return (
     <a href="/" className={"brand " + (mobile ? "mobile-logo" : "")}>
       <img
-        src="/assets/logo.png"
-        alt="Vida Shalom — desenvolvimento humano e saúde emocional"
+        src="/assets/logo-mentoria.png"
+        alt="Vida Shalom Mentoria"
       />
     </a>
   );

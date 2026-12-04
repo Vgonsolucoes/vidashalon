@@ -192,7 +192,7 @@ export default function App() {
   );
   const brand = (
     <Image
-      source={require("./assets/logo.png")}
+      source={require("./assets/logo-mentoria.png")}
       style={s.logo}
       resizeMode="contain"
       accessibilityLabel="Vida Shalom"

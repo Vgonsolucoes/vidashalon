@@ -1,6 +1,7 @@
 # Recursos visuais
 
-- `public/assets/logo.png`: logomarca original enviada pelo usuário, preservada sem edição.
+- `public/assets/logo-mentoria.png` e `mobile/assets/logo-mentoria.png`: nova logomarca Vida Shalom Mentoria enviada pelo usuário, preservada sem edição e com as cores originais.
+- `public/assets/logo.png`: identidade anterior, preservada no histórico do projeto e sem uso nas interfaces atuais.
 - `public/assets/hero.png`: fotografia gerada pela ferramenta integrada image_gen, usada na abertura do site. Não substitui a logomarca.
 - Ícones: formas SVG originais escritas para esta interface.
 
