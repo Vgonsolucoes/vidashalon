@@ -1,0 +1,1 @@
+{"expo":{"name":"Vida Shalom","slug":"vida-shalom","scheme":"vidashalom","version":"0.2.0","orientation":"portrait","userInterfaceStyle":"light","ios":{"supportsTablet":true,"bundleIdentifier":"br.com.vgon.vidashalom"},"android":{"package":"br.com.vgon.vidashalom"},"plugins":["expo-secure-store"],"assetBundlePatterns":["assets/*"]}}

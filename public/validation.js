@@ -1,1 +1,0 @@
-export function validCPF(value){const s=String(value).replace(/\D/g,'');if(s.length!==11||/^(\d)\1+$/.test(s))return false;for(let length=9;length<=10;length++){let sum=0;for(let i=0;i<length;i++)sum+=Number(s[i])*(length+1-i);const digit=(sum*10)%11%10;if(digit!==Number(s[length]))return false}return true}

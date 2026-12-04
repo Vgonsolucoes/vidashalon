@@ -1,0 +1,319 @@
+.loading {
+  padding: 100px 30px;
+  text-align: center;
+  font-family: var(--serif);
+  font-size: 30px;
+  color: var(--green);
+}
+.login-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  min-height: calc(100vh - 45px);
+  padding: 50px 30px;
+  background:
+    radial-gradient(ellipse at 10% 20%, #dce3c8, transparent 50%),
+    radial-gradient(ellipse at 90% 100%, #d7c58b66, transparent 50%), #f8f5eb;
+}
+.login-brand {
+  max-width: 440px;
+}
+.login-brand h1 {
+  font-size: 62px;
+}
+.login-brand p {
+  font-size: 17px;
+}
+.login-card {
+  width: 100%;
+  max-width: 450px;
+  background: #fffdf6;
+  padding: 35px;
+  border: 1px solid #ded6ba;
+  box-shadow: 0 15px 50px #2c3f1c0c;
+  border-radius: 22px;
+}
+.login-card > .brand {
+  width: 210px;
+  height: 140px;
+  margin: 0 auto 20px;
+}
+.login-card h1 {
+  font-size: 39px;
+}
+.login-card h2 {
+  font-size: 34px;
+}
+.login-card > p {
+  font-size: 14px;
+}
+.login-card label,
+.modal label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 18px 0 0;
+}
+.login-card input:not([type="checkbox"]),
+.login-card select,
+.modal input:not([type="checkbox"]),
+.modal select,
+.modal textarea,
+.search-input {
+  display: block;
+  width: 100%;
+  border: 1px solid #d9d4c2;
+  background: #fffef9;
+  color: var(--ink);
+  padding: 12px;
+  border-radius: 9px;
+  font: 14px var(--sans);
+  margin-top: 8px;
+}
+.modal textarea {
+  resize: vertical;
+}
+.login-card .checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.checkbox a {
+  color: #8e6d20;
+  text-decoration: underline;
+}
+.privacy-link {
+  display: block;
+  text-align: center;
+  font-size: 11px;
+  color: #8b907e;
+  margin-top: 25px;
+}
+.enrollment-stage {
+  min-height: calc(100vh - 45px);
+  padding: 45px 20px;
+  background:
+    radial-gradient(ellipse at 10% 10%, #e3e8ce, transparent 45%), #f7f3e8;
+}
+.enrollment-card {
+  max-width: 600px;
+  margin: auto;
+}
+.enrollment-card > .brand {
+  height: 125px;
+  margin-bottom: 10px;
+}
+.enrollment-stage > .login-card {
+  margin: auto;
+}
+.form-error {
+  padding: 13px 16px;
+  background: #faebe3;
+  color: #9e4432;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 15px 0;
+}
+.policy {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 25px 70px;
+}
+.policy > .brand {
+  width: 200px;
+  height: 130px;
+  margin-bottom: 25px;
+}
+.policy h1 {
+  font-size: 43px;
+}
+.policy h2 {
+  font-size: 29px;
+  margin-top: 32px;
+}
+.policy p {
+  font-size: 15px;
+}
+.real-chart {
+  display: grid;
+  gap: 22px;
+  padding: 20px 0;
+}
+.real-chart > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+}
+.real-chart span {
+  width: 100px;
+}
+.progress-summary {
+  text-align: center;
+  padding: 25px 0;
+}
+.progress-summary .big-number {
+  display: block;
+  padding: 0 0 15px;
+}
+.progress-summary h3 {
+  font-size: 15px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+.section-actions {
+  margin: 0 0 20px;
+}
+.search-input {
+  max-width: 420px;
+  margin: 0 0 20px;
+}
+.assessment-card {
+  display: block;
+  width: 100%;
+  text-align: left;
+  color: var(--ink);
+}
+.assessment-card .card-heading {
+  align-items: flex-start;
+}
+.assessment-card h3 {
+  font-size: 16px;
+}
+.assessment-card .badge {
+  font-size: 9px;
+  max-width: 130px;
+}
+.assessment-card p {
+  font-size: 12px;
+  margin: 5px 0;
+}
+.assessment-card .text-link {
+  display: block;
+  font-size: 12px;
+}
+.student-notification {
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.preserve-text {
+  white-space: pre-wrap;
+}
+.mobile-content .result-card {
+  padding: 0;
+}
+.mobile-content .result-bar > span {
+  width: 100px;
+}
+.modal .result-bar > span {
+  width: 150px;
+}
+.modal .result-card {
+  margin-top: 20px;
+}
+.sidebar nav {
+  position: relative;
+  z-index: 1;
+}
+.sidebar .sidebar-bottom {
+  margin-top: 30px;
+}
+.admin-main > .notice {
+  font-size: 13px;
+}
+.panel-foot {
+  margin-top: 20px;
+}
+.modal .notice p {
+  margin: 8px 0 0;
+}
+.mobile-content .notice p {
+  font-size: 12px;
+  margin: 8px 0 0;
+}
+@media (max-width: 950px) {
+  .login-stage {
+    gap: 40px;
+  }
+  .login-brand h1 {
+    font-size: 49px;
+  }
+  .login-brand {
+    max-width: 300px;
+  }
+  .admin-header .header-right small {
+    font-size: 10px;
+  }
+}
+@media (max-width: 650px) {
+  .login-stage {
+    display: block;
+    padding: 25px 18px;
+  }
+  .login-brand {
+    display: none;
+  }
+  .login-card {
+    padding: 25px;
+    max-width: 450px;
+    margin: auto;
+  }
+  .login-card > .brand {
+    width: 200px;
+    height: 130px;
+  }
+  .login-card h2 {
+    font-size: 32px;
+  }
+  .login-card h1 {
+    font-size: 35px;
+  }
+  .enrollment-stage {
+    padding: 22px 15px;
+  }
+  .enrollment-card .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .policy {
+    padding: 30px 22px;
+  }
+  .policy h1 {
+    font-size: 35px;
+  }
+  .section-actions {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .section-actions > button {
+    font-size: 12px;
+  }
+  .card-heading {
+    flex-wrap: wrap;
+  }
+  .card-heading > h2 {
+    flex: 1;
+  }
+  .modal .result-bar > span {
+    width: 100px;
+  }
+  .mobile-content .result-card .subtle {
+    line-height: 1.6;
+  }
+  .real-chart span {
+    width: 95px;
+  }
+  .admin-main .card .text-link.small {
+    font-size: 10px;
+    padding: 5px;
+  }
+  .reviewbar {
+    min-height: 70px;
+  }
+}
