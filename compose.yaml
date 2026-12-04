@@ -33,7 +33,9 @@ services:
     depends_on:
       postgres: { condition: service_healthy }
   mail-worker:
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile.worker
     restart: unless-stopped
     command: ["node", "scripts/mail-worker.mjs"]
     environment: *app_environment
