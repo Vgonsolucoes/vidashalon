@@ -2,14 +2,14 @@
 
 Destino: https://easypanel.vgon.com.br/projects/vidashalon
 
-Ainda não houve publicação. O painel exigiu autenticação na verificação. A plataforma local usa a porta 3200; a antiga prévia visual continua independente na porta 3100.
+Publicado em 4 de dezembro de 2026: https://vidashalon-web.54myeq.easypanel.host. Serviços criados: `postgres` (PostgreSQL 17), `web` (porta interna 3000) e `mail-worker` (Dockerfile.worker). O site e a API foram verificados; `/api/health` respondeu `{"ok":true}` com o PostgreSQL conectado. A conta inicial foi criada sem senha padrão. SMTP, Mercado Pago e instrumentos reais continuam pendentes. A plataforma local usa a porta 3200; a antiga prévia visual continua independente na porta 3100.
 
 ## Serviços
 
 1. No projeto `vidashalon`, adicione PostgreSQL 17 com volume persistente, usuário/banco exclusivos e senha forte. Use a URL interna, sem expor o banco na internet.
 2. Crie o serviço web a partir de `https://github.com/Vgonsolucoes/vidashalon`, branch `codex/plataforma-funcional`, build por Dockerfile, contexto raiz, porta interna 3000.
 3. Configure um domínio HTTPS e as variáveis de execução abaixo, sem incluí-las no build.
-4. Crie um worker com a mesma imagem e comando `node scripts/mail-worker.mjs`, mesmas variáveis e sem domínio público.
+4. Crie um worker com o mesmo repositório, builder `Dockerfile.worker`, comando padrão `node scripts/mail-worker.mjs` e mesmas variáveis. Ele não precisa de servidor HTTP nem healthcheck HTTP.
 5. Execute `node scripts/migrate.mjs` no terminal do serviço. A API também cria a estrutura inicial de forma idempotente na primeira chamada.
 6. Defina `ADMIN_EMAIL` e execute `node scripts/create-admin.mjs` uma vez. O usuário define a senha pelo link enviado via SMTP; não há senha padrão.
 
