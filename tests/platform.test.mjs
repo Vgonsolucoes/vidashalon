@@ -209,6 +209,17 @@ await test("Ativação é de uso único e revoga sessões anteriores", async () 
   const response = await call("auth/activate", { token: raw, password });
   assert.equal(response.status, 200);
   assert.equal(
+    Number(
+      (
+        await one(
+          "SELECT COUNT(*) AS count FROM mail_jobs WHERE user_id=$1 AND status='pending'",
+          [studentId],
+        )
+      ).count,
+    ),
+    0,
+  );
+  assert.equal(
     (await call("auth/activate", { token: raw, password })).status,
     400,
   );
