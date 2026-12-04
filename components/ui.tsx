@@ -21,7 +21,7 @@ export function Brand({ mobile = false }: { mobile?: boolean }) {
   return (
     <a href="/" className={"brand " + (mobile ? "mobile-logo" : "")}>
       <img
-        src="/assets/logo-mentoria.png"
+        src="/assets/logo-mentoria-transparente.png"
         alt="Vida Shalom Mentoria"
       />
     </a>
