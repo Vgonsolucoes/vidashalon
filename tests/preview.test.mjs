@@ -1,0 +1,12 @@
+import {test,after,before} from 'node:test';
+import assert from 'node:assert/strict';
+import {server} from '../server.mjs';
+import {validCPF} from '../public/validation.js';
+let base;
+before(async()=>{await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));base=`http://127.0.0.1:${server.address().port}`;});
+after(()=>new Promise(resolve=>server.close(resolve)));
+test('CPF: aceita dígitos verificadores corretos e máscara',()=>{assert.equal(validCPF('529.982.247-25'),true);assert.equal(validCPF('52998224725'),true)});
+test('CPF: rejeita repetição, comprimento e dígito alterado',()=>{for(const value of ['11111111111','00000000000','123','52998224724',''])assert.equal(validCPF(value),false)});
+test('Todas as rotas principais e recursos locais respondem',async()=>{for(const route of ['/','/painel','/estudante','/matricula','/app.js','/validation.js','/style.css','/assets/logo.png','/assets/hero.png']){const response=await fetch(base+route);assert.equal(response.status,200,route);assert.equal(response.headers.get('x-content-type-options'),'nosniff');await response.arrayBuffer();}});
+test('Recurso inexistente responde 404',async()=>{assert.equal((await fetch(base+'/missing.css')).status,404)});
+test('Travessia de diretório codificada não expõe arquivos',async()=>{const response=await fetch(base+'/%2e%2e%5cpackage.json');assert.notEqual(response.status,200)});
